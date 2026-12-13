@@ -6,6 +6,14 @@ Bank past a moonlit clock tower and dive between high-rises. **Nightfall** is a 
 
 ![A wingsuit pilot faces the first golden ring beneath the moon and the clock tower](screenshots/01-nightfall.png)
 
+## Gameplay
+
+Each clip shows 10 seconds of flight at 2× speed. Select a GIF to view it at 640 × 480.
+
+| Golden rings | Suspension bridge | Street dive |
+|:---:|:---:|:---:|
+| [![Golden rings](gameplay/Nightfall-01-Gates.gif)](gameplay/Nightfall-01-Gates.gif) | [![Suspension bridge](gameplay/Nightfall-02-River.gif)](gameplay/Nightfall-02-River.gif) | [![Street dive](gameplay/Nightfall-03-Street.gif)](gameplay/Nightfall-03-Street.gif) |
+
 ## Getting started
 
 1. Open [Nightfall.html](Nightfall.html) and select **Download raw file** on GitHub.

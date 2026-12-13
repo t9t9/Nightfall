@@ -6,6 +6,14 @@
 
 ![달과 시계탑을 배경으로 첫 번째 황금 링을 바라보는 윙슈트 조종사](screenshots/01-nightfall.png)
 
+## 게임 플레이
+
+각 장면은 10초간의 비행을 2배속으로 담았습니다. GIF를 선택하면 640 × 480 크기로 볼 수 있습니다.
+
+| 황금 링 통과 | 현수교 위 활공 | 도심 저공비행 |
+|:---:|:---:|:---:|
+| [![황금 링 통과](gameplay/Nightfall-01-Gates.gif)](gameplay/Nightfall-01-Gates.gif) | [![현수교 위 활공](gameplay/Nightfall-02-River.gif)](gameplay/Nightfall-02-River.gif) | [![도심 저공비행](gameplay/Nightfall-03-Street.gif)](gameplay/Nightfall-03-Street.gif) |
+
 ## 시작하기
 
 1. [Nightfall.html](Nightfall.html)을 열고 GitHub의 **Download raw file** 버튼으로 저장합니다.
